@@ -1,0 +1,211 @@
+body{
+    background-color: white !important;
+      font-family: "Plus Jakarta Sans" !important;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+}
+.container{
+    flex: 1;
+}
+.navbar{
+    height: 5rem ;
+}
+.fa-compass{
+  color: #fe424d;
+  font-size: 2rem;
+}
+.nav-link{
+    color: #222222 !important;
+}
+
+
+/* footer */
+/* Footer */
+.f-info {
+    text-align: center;
+    min-height: 8rem;
+    background-color: #ebebeb;
+    color: #222222;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.f-info-links,
+.f-info-socials,
+.f-info-brand {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.f-info-links a {
+    text-decoration: none;
+    color: #222222;
+}
+
+.f-info-links a:hover {
+    text-decoration: underline;
+}
+
+.f-info-socials i {
+    font-size: 1.2rem;
+    margin-right: 1rem;
+}
+
+/* cards */
+
+.listing-card{
+    border: none !important;
+    margin-bottom: 2rem;
+        background-color: white !important;
+
+
+}
+.card-img-top{
+    border-radius: 1rem !important;
+    width: 100% !important;
+    object-fit: cover !important;
+}
+.card-body{
+    padding: 0;
+
+}
+.card-text p{
+    font-weight: 400 !important;
+    color:black !important;
+}
+
+.listing-link{
+    text-decoration: none;
+}
+
+/* card effect */
+
+.card-img-overlay{
+    opacity: 0;
+}
+.card-img-overlay:hover{
+    opacity: 0.2;
+    background-color: #ebebeb;
+}
+
+.add-btn{
+     background-color: #fe424d !important;
+     border: none !important;
+}
+
+/* Main heading */
+h3 {
+    color: #000000 !important;
+}
+
+/* Input text */
+.form-control {
+    color: #000000 !important;
+    background-color: #ffffff !important;
+}
+
+/* Placeholder text */
+.form-control::placeholder {
+    color: #000000;
+    opacity: 1;
+}
+
+/* Labels */
+.form-label {
+    color: #000000 !important;
+}
+
+/* edit page */
+.edit-btn{
+     background-color: #fe424d !important;
+     border: none !important;
+}
+
+/* show page */
+
+.show-img{
+    height: 30vh;
+    
+}
+
+.btns{
+    display: flex;
+
+}
+.show-card{
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.show-card .card-text {
+    color: #000000 !important;
+}
+
+.show-card .card-text b {
+    color: #000000 !important;
+}
+
+/* indexpage text */
+.listing-link,
+.listing-link .card-text,
+.listing-link .card-text b {
+    color: #000000 !important;
+}
+
+.card {
+    background-color: white !important;
+    color: black !important;
+}
+
+.card .card-title,
+.card .card-text {
+    color: black !important;
+}
+h4, 
+p {
+    color: black !important;
+}
+.alert-success {
+    background-color: #d1e7dd;
+    color: #0f5132;
+    border-color: #badbcc;
+    position: relative;
+
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.alert-success .btn-close {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+}
+.custom-error-alert {
+    background-color: #f8d7da;
+    color: #842029;
+    border: 1px solid #f5c2c7;
+
+    max-width: 500px;
+    margin: 20px auto;
+
+    position: relative;
+    padding: 15px 45px 15px 15px;
+}
+
+.custom-error-alert .btn-close {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+}
+
+
+/* map styling */
+#map { height: 400px;
+ width: 80vh;
+}
