@@ -46,9 +46,11 @@ app.use(methodOverride("_method"));
 app.engine('ejs', ejsMate);
 app.use(express.static(path.join(__dirname,"/public")));    
 
-app.listen(8080,()=>{
-    console.log("app is lisenting to the server");
-})
+const port = process.env.PORT || 8080;
+
+app.listen(port, "0.0.0.0", () => {
+    console.log(`App is listening on port ${port}`);
+});
 
 
 const store = MongoStore.create({
